@@ -15,4 +15,5 @@ def test_metrics_timestamp_is_naive_utc_without_deprecation_warning():
 
     parsed = datetime.fromisoformat(timestamp)
     assert parsed.tzinfo is None
+    assert timestamp == parsed.isoformat()
     assert before <= parsed <= after
